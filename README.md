@@ -13,7 +13,8 @@ Per insegnanti, educatori, studenti, credenti e lettori laici interessati al rap
 ## Dove acquistarlo
 
 - [Youcanprint](https://store.youcanprint.it/la-parola-che-forma-etica-digitale-e-vangelo-nel-tempo-delle-macchine/b/faaf2ddb-d158-5ed2-8ae9-d01ee2814932)
-- [Amazon](https://www.amazon.it/dp/B0HP2YBRJY)
+- [Amazon](https://www.amazon.it/dp/B0HNYHZPNW)
+- [Kindle (ebook)](https://www.amazon.it/dp/B0HP2YBRJY)
 - [IBS](https://www.ibs.it/parola-che-forma-etica-digitale-libro-pierangelo-indolfi/e/9791224804185)
 - [laFeltrinelli](https://www.lafeltrinelli.it/parola-che-forma-etica-digitale-libro-pierangelo-indolfi/e/9791224804185)
 
